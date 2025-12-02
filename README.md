@@ -5,4 +5,4 @@ Game rules: You play with 2 dice against the casino. Each round of the game you 
 
 How it works: The program greets you with "Welcome to CRAPS'!" and lets you start the game and then roll the dice. You can play as much as you want until you want to stop the program by typing "stop" on the next roll sentence. 
 
-To run it, you can open the file in any Python environment, run it: python  and follow the instructions.
+To run it, you can open the file in any Python environment, run it: python CRAPSbyVICTOR.py and follow the instructions.
